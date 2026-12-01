@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Sahil Sharan 👋
 
-<!--
-**sahilsharan12/sahilsharan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML Engineer · Data Scientist · GeoAI Developer**
 
-Here are some ideas to get you started:
+I build end-to-end AI solutions at the intersection of machine learning, geospatial intelligence and generative AI — from data preparation and model evaluation to APIs, deployment and monitoring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sahil-sharan7101/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github)](https://github.com/sahilsharan12)
+
+## Technical expertise
+
+| Domain | Technologies |
+| --- | --- |
+| Machine learning & deep learning | Python, scikit-learn, PyTorch, XGBoost, CatBoost |
+| Generative AI & agents | LLMs, RAG, LangGraph, Ollama, Qwen, ChromaDB |
+| Computer vision & GeoAI | DINOv2, SAM, satellite imagery, remote sensing, Rasterio, Google Earth Engine |
+| Data engineering & retrieval | SQL, PostgreSQL, pgvector, FAISS, Xarray, Dask, Zarr |
+| APIs & application development | FastAPI, REST APIs, React, TypeScript |
+| MLOps & engineering | Docker, GitHub Actions, MLflow, DVC, Prometheus, Grafana |
+
+## Featured projects
+
+### [AI Customer Support Agent](https://github.com/sahilsharan12/ai-customer-support-agent)
+
+Local-first agentic AI application with grounded policy retrieval, order management, return workflows, role-based access and human-in-the-loop review.
+
+- LangGraph orchestration, Ollama, FastAPI, SQLite and optional Chroma vector retrieval.
+- Reported local intent evaluation: **98.85% accuracy and 98.74% macro F1** on 3,642 held-out examples.
+- Policy benchmark: six evidence-and-citation cases and one abstention case passed.
+
+### [Land Use and Land Cover Classification](https://github.com/sahilsharan12/Land_use_Land_cover_Classification_using_Machine_Learning)
+
+Geospatial machine learning research focused on satellite-based land cover mapping, spatial analysis and classification accuracy assessment.
+
+### TalentLens AI — local-first resume intelligence
+
+Explainable resume and job-description matching with configurable deterministic scoring, semantic retrieval, optional recruiter assessment, report generation and application tracking.
+
+- FastAPI, React, PostgreSQL/pgvector, Redis, BGE embeddings, Ollama, Docker, MLflow and DVC.
+- Documented local QA: **60 automated checks passed**, including browser and live local Ollama checks.
+- Experimental ATS simulation, not a prediction of employer screening outcomes.
+- Repository access and public release are subject to publication review.
+
+## Research and engineering interests
+
+- Geospatial foundation models and satellite image embeddings
+- Semantic similarity search and retrieval evaluation
+- Computer vision for Earth observation
+- Reliable AI agents and evidence-grounded generative AI
+- Reproducible ML pipelines, evaluation and deployment
+
+## Let's connect
+
+I'm interested in opportunities and collaborations in AI/ML engineering, data science, GeoAI, computer vision and applied generative AI.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/sahil-sharan7101/) · [Explore my repositories](https://github.com/sahilsharan12?tab=repositories)
+
+---
+
+*Project metrics refer to documented local benchmarks and should not be interpreted as production performance guarantees.*
