@@ -37,9 +37,13 @@ Local-first RAG research workbench for **systematically benchmarking retrieval s
 - **326/326 held-out evaluations completed**; across GeoAI, SQuAD 2.0 and HotpotQA, Dense achieved **0.927 evidence-group Recall@3** with **2.172 s query P95**, versus Agentic RAG at **0.920** and **4.370 s**.
 - [Architecture and setup](https://github.com/sahilsharan12/raglab-evaluation-framework#readme) · [Held-out benchmark report](https://github.com/sahilsharan12/raglab-evaluation-framework/blob/main/docs/TASK010B_HELD_OUT_RESULTS.md)
 
-### [Land Use and Land Cover Classification](https://github.com/sahilsharan12/Land_use_Land_cover_Classification_using_Machine_Learning)
+### [GeoAI — Satellite-based Land Use and Land Cover Mapping](https://github.com/sahilsharan12/Land_use_Land_cover_Classification_using_Machine_Learning)
 
-Geospatial machine learning research focused on satellite-based land cover mapping, spatial analysis and classification accuracy assessment.
+Earth observation and spatial machine learning for land cover intelligence in Pune district, India.
+
+- Sentinel-2 multispectral imagery, temporal NDVI/MNDWI/NDBI, VIIRS nighttime lights and SRTM terrain; Google Earth Engine and Python.
+- Eight historical ML model experiments; CRS-aware raster alignment, spatial block holdout and windowed Random Forest inference implemented in a new baseline.
+- GIS-ready GeoTIFF outputs and class-level accuracy assessment (confusion matrix, user/producer accuracy, macro F1 and kappa). New spatial benchmark execution pending.
 
 ### TalentLens AI — local-first resume intelligence
 
