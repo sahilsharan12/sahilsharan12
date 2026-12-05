@@ -28,6 +28,15 @@ Local-first agentic AI application with grounded policy retrieval, order managem
 - Reported local intent evaluation: **98.85% accuracy and 98.74% macro F1** on 3,642 held-out examples.
 - Policy benchmark: six evidence-and-citation cases and one abstention case passed.
 
+### [RAGLab — Retrieval-Augmented Generation Evaluation Framework](https://github.com/sahilsharan12/raglab-evaluation-framework)
+
+Local-first RAG research workbench for **systematically benchmarking retrieval strategies, evidence quality, answer grounding and latency** across diverse question-answering datasets.
+
+- **15 RAG architectures**, six embedding profiles and four chunking strategies; interactive **FastAPI + Streamlit** experiment inspection.
+- Reproducible pipelines with **Python, Ollama, FAISS, BM25, MLflow, DVC, Optuna and Prometheus**.
+- **326/326 held-out evaluations completed**; across GeoAI, SQuAD 2.0 and HotpotQA, Dense achieved **0.927 evidence-group Recall@3** with **2.172 s query P95**, versus Agentic RAG at **0.920** and **4.370 s**.
+- [Architecture and setup](https://github.com/sahilsharan12/raglab-evaluation-framework#readme) · [Held-out benchmark report](https://github.com/sahilsharan12/raglab-evaluation-framework/blob/main/docs/TASK010B_HELD_OUT_RESULTS.md)
+
 ### [Land Use and Land Cover Classification](https://github.com/sahilsharan12/Land_use_Land_cover_Classification_using_Machine_Learning)
 
 Geospatial machine learning research focused on satellite-based land cover mapping, spatial analysis and classification accuracy assessment.
